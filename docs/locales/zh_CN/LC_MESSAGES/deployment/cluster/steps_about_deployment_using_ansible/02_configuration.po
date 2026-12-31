@@ -1,0 +1,61 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2025, DataCanvas
+# This file is distributed under the same license as the DingoDB package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2025.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: DingoDB \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-04-27 18:44+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: zh_CN\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.17.0\n"
+
+#: ../../source/deployment/cluster/steps_about_deployment_using_ansible/02_configuration.md:1
+#: f46beccca3494e87ae7a427e9310d753
+msgid "Update Configuration about Ansible playbook"
+msgstr ""
+
+#: ../../source/deployment/cluster/steps_about_deployment_using_ansible/02_configuration.md:3
+#: eb1595cf4d9c44149090a6bde13d659b
+msgid "Pull git deploy code"
+msgstr ""
+
+#: ../../source/deployment/cluster/steps_about_deployment_using_ansible/02_configuration.md:10
+#: 959e5e1d97304f99a7a7823798dc2e03
+msgid "Deployment configuration"
+msgstr ""
+
+#: ../../source/deployment/cluster/steps_about_deployment_using_ansible/02_configuration.md:12
+#: e2f06d82987c41b6951df4fa369bac7d
+msgid "**Configure installation options**"
+msgstr ""
+
+#: ../../source/deployment/cluster/steps_about_deployment_using_ansible/02_configuration.md:14
+#: 75433df9f92f4d74a2fe159bedc558bb
+msgid "Configuration file address: dingo-deploy/group_vars/all/_shared.yml"
+msgstr ""
+
+#: ../../source/deployment/cluster/steps_about_deployment_using_ansible/02_configuration.md:133
+#: 2255e78c38bf46da86e678fbd90f54d0
+msgid "Download Package"
+msgstr ""
+
+#: ../../source/deployment/cluster/steps_about_deployment_using_ansible/02_configuration.md:159
+#: a14c105932714c7181214030cc946f95
+msgid "Config Hosts"
+msgstr ""
+
+#: ../../source/deployment/cluster/steps_about_deployment_using_ansible/02_configuration.md:160
+#: 8fa6b2b2015f4b1a8d7b7c9c0d081b37
+msgid "Configuration file address： inventory/hosts"
+msgstr ""
+

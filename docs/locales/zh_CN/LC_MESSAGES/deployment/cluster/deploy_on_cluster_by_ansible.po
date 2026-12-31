@@ -1,0 +1,227 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2025, DataCanvas
+# This file is distributed under the same license as the DingoDB package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2025.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: DingoDB \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-04-27 18:44+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: zh_CN\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.17.0\n"
+
+#: ../../source/deployment/cluster/deploy_on_cluster_by_ansible.md:1
+#: 1383244bfc414299ae296c6a249bbb23
+msgid "Deploy DingoDB Cluster By Ansible"
+msgstr ""
+
+#: ../../source/deployment/cluster/deploy_on_cluster_by_ansible.md:3
+#: 8b8a2a5e937045289f857bfdc35f3fc3
+msgid ""
+"[DingoDB](https://github.com/dingodb/dingo) is a real-time Hybrid Serving"
+" & Analytical Processing (HSAP) Database. It can execute high-frequency "
+"queries and upsert, interactive analysis, multi-dimensional analysis in "
+"extremely low latency. To achieve high concurrency and high throughput, "
+"DingoDB uses an elastic distributed deployment mode."
+msgstr ""
+
+#: ../../source/deployment/cluster/deploy_on_cluster_by_ansible.md:5
+#: 2acef658bcbb4644af9d06ab9fb92aea
+msgid ""
+"In order to simplify the deployment, this project introduces the "
+"deployment of DingoDB using [ansible](https://www.ansible.com/)."
+msgstr ""
+
+#: ../../source/deployment/cluster/deploy_on_cluster_by_ansible.md:7
+#: 6afb885063e2410695e628c27752a8f0
+msgid "1. Cluster Mode"
+msgstr ""
+
+#: ../../source/deployment/cluster/deploy_on_cluster_by_ansible.md:9
+#: a2afb0d82ade4e89a9988eced6434508
+msgid "![Cluster Topology](../images/cluster_topology.png)"
+msgstr ""
+
+#: ../../source/deployment/cluster/deploy_on_cluster_by_ansible.md:9
+#: 4b732d08f6934fa188a3aa20b6edfa15
+msgid "Cluster Topology"
+msgstr ""
+
+#: ../../source/deployment/cluster/deploy_on_cluster_by_ansible.md:11
+#: 3e1da55e85cc4b479b2c55353a34ba56
+msgid "The roles in the cluster are mainly divided into:"
+msgstr ""
+
+#: ../../source/deployment/cluster/deploy_on_cluster_by_ansible.md:13
+#: c3b2962a056c47c7a53471e784f28087
+msgid "Coordinator"
+msgstr ""
+
+#: ../../source/deployment/cluster/deploy_on_cluster_by_ansible.md:15
+#: fc8ebe18a7734d4a9bad5173cc108c9c
+msgid ""
+"Coordinator act as the master of the cluster. It is responsible for the "
+"management and scheduler of data replications of DingoDB cluster."
+msgstr ""
+
+#: ../../source/deployment/cluster/deploy_on_cluster_by_ansible.md:17
+#: b3c576ad86a141339e1f3c9f549ffdab
+msgid "Store"
+msgstr ""
+
+#: ../../source/deployment/cluster/deploy_on_cluster_by_ansible.md:19
+#: be5cc7c734b84dc89ea7826ab0bc82a2
+msgid ""
+"Store act as the storage of the cluster,  It is responsible for managing "
+"the entire storage"
+msgstr ""
+
+#: ../../source/deployment/cluster/deploy_on_cluster_by_ansible.md:21
+#: af599ea9ea274604adb608619550073a
+msgid "Executor"
+msgstr ""
+
+#: ../../source/deployment/cluster/deploy_on_cluster_by_ansible.md:23
+#: 9ab555ffd0254ad7aac97bb239cf076e
+msgid ""
+"Executor act as the worker of the cluster. It is responsible for "
+"executing the physical execution plan of  SQL to scan and compute the "
+"data."
+msgstr ""
+
+#: ../../source/deployment/cluster/deploy_on_cluster_by_ansible.md:25
+#: 74aec3968ba0440499c868161662605c
+msgid "Driver-MySQL/Driver-Dingo"
+msgstr ""
+
+#: ../../source/deployment/cluster/deploy_on_cluster_by_ansible.md:27
+#: fc7bf05e00ef47958f619ae7dcd00dab
+msgid ""
+"DingoDB uses JDBC driver to perform table-level data operations, such as "
+"create, insert, update, delete, etc. Driver Proxy act as the proxy of "
+"JDBC Connection."
+msgstr ""
+
+#: ../../source/deployment/cluster/deploy_on_cluster_by_ansible.md:29
+#: bdc7d6be84c84da7b5f44ead674e3fc6
+msgid "1.1 Installation prerequisites"
+msgstr ""
+
+#: ../../source/deployment/cluster/deploy_on_cluster_by_ansible.md:30
+#: 29e79c9151b8409ea1b8f0023a8d684b
+msgid "Version of OS"
+msgstr ""
+
+#: ../../source/deployment/cluster/deploy_on_cluster_by_ansible.md:32
+#: e8d5eb83a8354022a949c059a33f6681
+msgid "CentOS 8.x."
+msgstr ""
+
+#: ../../source/deployment/cluster/deploy_on_cluster_by_ansible.md:34
+#: 52223f04a31945d8984f3a1398d5e5bf
+msgid "Repository of Yum works fine"
+msgstr ""
+
+#: ../../source/deployment/cluster/deploy_on_cluster_by_ansible.md:36
+#: ffeb06a90e13468e9eb8b6a6cb341671
+msgid ""
+"The repository will be used to install basic tools needed by the cluster,"
+" such as `python3`."
+msgstr ""
+
+#: ../../source/deployment/cluster/deploy_on_cluster_by_ansible.md:38
+#: fd3cb5a76c3c436a90a31f4613c64138
+msgid "Ansible Host"
+msgstr ""
+
+#: ../../source/deployment/cluster/deploy_on_cluster_by_ansible.md:40
+#: 16fac4f70b5842349109bcb937e6b9a2
+msgid ""
+"A host installed with `ansible` is required to  distribute cluster "
+"configuration and related software modules about DingoDB. This machine "
+"can also be replaced by one node in DingoDB cluster such as `Store-1` or "
+"`Coordinator-1`."
+msgstr ""
+
+#: ../../source/deployment/cluster/deploy_on_cluster_by_ansible.md:41
+#: 5f5a95ca20424bd6a6406d37a1e34892
+msgid "1.2 Deployment Guidelines"
+msgstr ""
+
+#: ../../source/deployment/cluster/deploy_on_cluster_by_ansible.md:42
+#: f687cfd5470c4874bea48b07292f453e
+msgid ""
+"In the cluster mode, `ansible` is selected as the deployment tools. You "
+"can use this guide to install a DingoDB cluster."
+msgstr ""
+
+#: ../../source/deployment/cluster/deploy_on_cluster_by_ansible.md:44
+#: 626268664a43440da1007f1eb0d86b81
+msgid "1.2.1 Install Steps"
+msgstr ""
+
+#: ../../source/deployment/cluster/deploy_on_cluster_by_ansible.md:45
+#: 3e34e54f06a14456935ae3faa76f8d57
+msgid ""
+"You can follow this guide to install a dingo cluster: "
+"[![asciicast](https://asciinema.org/a/kpqwIfdN2NcyUIqHC5RJrmMjK.svg)](https://asciinema.org/a/kpqwIfdN2NcyUIqHC5RJrmMjK)"
+msgstr ""
+
+#: ../../source/deployment/cluster/deploy_on_cluster_by_ansible.md:45
+#: ed57d747aaeb4bcca6bd11ec7b2c0975
+msgid "asciicast"
+msgstr ""
+
+#: ../../source/deployment/cluster/deploy_on_cluster_by_ansible.md:48
+#: 762ddfc86718484a855bcde0dfc40fbf
+msgid "1.2.2 Installation Notes"
+msgstr ""
+
+#: ../../source/deployment/cluster/deploy_on_cluster_by_ansible.md:49
+#: b5526c6b68a84b8fa8d3434f4e17aaaa
+msgid "define cluster configuration"
+msgstr ""
+
+#: ../../source/deployment/cluster/deploy_on_cluster_by_ansible.md:51
+#: 2c949040e76740cbac5e5d5b2566278c
+msgid ""
+"Edit the configuration inventory/hosts, use the real host, user, password"
+" to replace the item."
+msgstr ""
+
+#: ../../source/deployment/cluster/deploy_on_cluster_by_ansible.md:82
+#: 9df15af7c4fd45ad92f1020078d5d901
+msgid "Check Python3 is installed"
+msgstr ""
+
+#: ../../source/deployment/cluster/deploy_on_cluster_by_ansible.md:84
+#: 0c0dd36ec6bc49718b1baf6c1766e3c9
+msgid ""
+"Check Python3 is installed or not on DingoDB cluster, if `Python3` is not"
+" installed, We can use ansible to install `Python3` using such command."
+msgstr ""
+
+#: ../../source/deployment/cluster/deploy_on_cluster_by_ansible.md:89
+#: 963223b405264b40b7dc41d0d4575dce
+msgid "Start to install"
+msgstr ""
+
+#: ../../source/deployment/cluster/deploy_on_cluster_by_ansible.md:90
+#: b7a2069c125d4722b66b1bc61a23ebfd
+msgid "Copy artifacts"
+msgstr ""
+
+#: ../../source/deployment/cluster/deploy_on_cluster_by_ansible.md:96
+#: 9712947afeb14af98d9cfcc8083aa327
+msgid "Executor ansible script"
+msgstr ""
+

@@ -1,0 +1,33 @@
+spring:
+    application:
+        name: dingodb-monitor
+    cache:
+        type: ehcache
+        ehcache:
+          config: classpath:ehcache.xml
+    datasource:
+      url: jdbc:mysql://node1:3307/information_schema?useSSL=false&serverTimezone=UTC&useLegacyDatetimeCode=false&allowPublicKeyRetrieval=true
+      username: root
+      password: 123123
+    jpa:
+      database-platform: org.hibernate.dialect.MySQLDialect
+      show-sql: true
+server:
+  compression:
+    enabled: true
+    mime-types: text/html,text/xml,text/plain,text/css, application/javascript, application/json
+    min-response-size: 1024
+  host: 127.0.0.1
+  port: 13001
+  coordinatorExchangeSvrList: node1:22001,node1:22002,node1:22003
+  prometheus: PROMETHEUS_URL
+  monitor:
+    executor:
+      heapAlarmThreshold: 80
+      logPath: logPath
+    instance:
+      exportPort: 19100
+      cpuAlarmThreshold: 70
+      memAlarmThreshold: 70
+      diskAlarmThreshold: 90
+

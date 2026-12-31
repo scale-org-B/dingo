@@ -1,0 +1,46 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2025, DataCanvas
+# This file is distributed under the same license as the DingoDB package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2025.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: DingoDB \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-04-27 18:44+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: zh_CN\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.17.0\n"
+
+#: ../../source/deployment/cluster/steps_about_deployment_using_ansible/03_deploy_on_ansible.md:1
+#: a999ba8c509b4df4b546efec981d0da7
+msgid "Deploy On Ansible"
+msgstr ""
+
+#: ../../source/deployment/cluster/steps_about_deployment_using_ansible/03_deploy_on_ansible.md:3
+#: 3bfb515b018e413a8ac402c3582abf66
+msgid "Start to Deploy DingoDB"
+msgstr ""
+
+#: ../../source/deployment/cluster/steps_about_deployment_using_ansible/03_deploy_on_ansible.md:13
+#: 2c2ca89d1605417ba97c5746b0a2f1df
+msgid "Ansible usage"
+msgstr ""
+
+#: ../../source/deployment/cluster/steps_about_deployment_using_ansible/03_deploy_on_ansible.md:15
+#: 9a1ba03bd7834c0785cceca2472d18f9
+msgid "**Command-line usage**"
+msgstr ""
+
+#: ../../source/deployment/cluster/steps_about_deployment_using_ansible/03_deploy_on_ansible.md:26
+#: 71cd63e491504ee1baa0b7116f2c891c
+msgid "**Management tool DingoControl**"
+msgstr ""
+

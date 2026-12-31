@@ -1,0 +1,279 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2025, DataCanvas
+# This file is distributed under the same license as the DingoDB package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2025.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: DingoDB \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-04-27 18:44+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: zh_CN\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.17.0\n"
+
+#: ../../source/deployment/single-machine/sql_operations.md:1
+#: 3ad9557e229941d1b1d553cb8386535e
+msgid "SQL基本操作"
+msgstr ""
+
+#: ../../source/deployment/single-machine/sql_operations.md:3
+#: 364a60b1c1d34e6ca47fac9109710838
+msgid "DingoDB安装部署成功后，因为DingoDB兼容MySQL语义，您可以通过SQL工具或者MySQL客户端中连接DingoDB，并执行SQL语句。"
+msgstr ""
+
+#: ../../source/deployment/single-machine/sql_operations.md:5
+#: a2d1d5523ae541f5b68326ca696da9b1
+msgid "1、创建表"
+msgstr ""
+
+#: ../../source/deployment/single-machine/sql_operations.md:7
+#: 12ea3927de7c4e5ca8d1517a8bee2eb6
+msgid "1）参数说明"
+msgstr ""
+
+#: ../../source/deployment/single-machine/sql_operations.md
+#: ce27ac37b19944e49ac17745faff9e0f
+msgid "参数"
+msgstr ""
+
+#: ../../source/deployment/single-machine/sql_operations.md
+#: 37c65722e43c4aa597b422401d651cb5
+msgid "说明"
+msgstr ""
+
+#: ../../source/deployment/single-machine/sql_operations.md
+#: 780d403b15804042bc622cc710720a56
+msgid "详情"
+msgstr ""
+
+#: ../../source/deployment/single-machine/sql_operations.md
+#: 8c1caeb10c454813a8e00a848255af76
+msgid "语法"
+msgstr ""
+
+#: ../../source/deployment/single-machine/sql_operations.md
+#: c52941cd43db469d8bdafd45d9c981ac
+msgid "Table Name"
+msgstr ""
+
+#: ../../source/deployment/single-machine/sql_operations.md
+#: 214b06ee702c4683b7f8ebbe4f184860
+msgid "表名"
+msgstr ""
+
+#: ../../source/deployment/single-machine/sql_operations.md
+#: ecd5b4a615844c0d85deedd0fa6ae0a5
+msgid "表的名称，必须在数据库中唯一，并遵循命名规则。"
+msgstr ""
+
+#: ../../source/deployment/single-machine/sql_operations.md
+#: cd68a834cd154d5cab1c89c2de99aab1
+msgid "Table table_name"
+msgstr ""
+
+#: ../../source/deployment/single-machine/sql_operations.md
+#: f4b48c0246d8406ebc4e9f702150c1f2
+msgid "Replica"
+msgstr ""
+
+#: ../../source/deployment/single-machine/sql_operations.md
+#: 0d910a94c9314f9aae4478bddcd344ff
+msgid "副本数"
+msgstr ""
+
+#: ../../source/deployment/single-machine/sql_operations.md
+#: cde02e112ecc48829015043515b4e407
+msgid "表的副本数量。"
+msgstr ""
+
+#: ../../source/deployment/single-machine/sql_operations.md
+#: b4e4ee49973747f4b2978f41f4c1d0ac
+#, python-brace-format
+msgid "Replica = {replica}"
+msgstr ""
+
+#: ../../source/deployment/single-machine/sql_operations.md
+#: cfeeffcadd5d4984b8081fe441e02cf3
+msgid "Autoincrement"
+msgstr ""
+
+#: ../../source/deployment/single-machine/sql_operations.md
+#: bf8fac9e85cb4d8fb8bd6e69e1916501
+msgid "自增字段"
+msgstr ""
+
+#: ../../source/deployment/single-machine/sql_operations.md
+#: 4d7eb005ccf44b74931f8e3208172315
+msgid "指定某字段为自增列，目前仅支持 `int` 类型，并可设置自增初始值。"
+msgstr ""
+
+#: ../../source/deployment/single-machine/sql_operations.md
+#: a8d5f41049e742a3af6f37bee00b2578
+msgid "Auto_increment"
+msgstr ""
+
+#: ../../source/deployment/single-machine/sql_operations.md
+#: 0eff6ab9f685467e807e615679548af7
+msgid "Partition By"
+msgstr ""
+
+#: ../../source/deployment/single-machine/sql_operations.md
+#: 12d776db7e214922acfedf8845514ad7
+msgid "Range分区：按范围分区;"
+msgstr ""
+
+#: ../../source/deployment/single-machine/sql_operations.md
+#: 701f98df8b974aef8493025bcfbfedce
+msgid "根据指定范围将数据划分到不同的分区中。可以根据某个列或多列的值进行范围分区。"
+msgstr ""
+
+#: ../../source/deployment/single-machine/sql_operations.md
+#: 85d57975c5d74a9f8cee38ebf2badd0f
+msgid "Partition by range values (1,100),(101,200);"
+msgstr ""
+
+#: ../../source/deployment/single-machine/sql_operations.md
+#: 3659d18c7d5840aea9112cee4fc1bf97
+msgid "Hash分区：按Key的Hash值分区；"
+msgstr ""
+
+#: ../../source/deployment/single-machine/sql_operations.md
+#: 4b27ac3eaf4f4639a5fbd1b2551b52a3
+msgid "通过对某列或多列的哈希值进行分区，每个哈希值确定数据所属分区。"
+msgstr ""
+
+#: ../../source/deployment/single-machine/sql_operations.md
+#: cedb58a6a4be407d9ec97a923e313671
+msgid "Engine"
+msgstr ""
+
+#: ../../source/deployment/single-machine/sql_operations.md
+#: 3cf54f3baefd4486bd777ab5287c0148
+msgid "存储引擎"
+msgstr ""
+
+#: ../../source/deployment/single-machine/sql_operations.md
+#: b9c763fc555646b1b639469e04970af2
+msgid "创建表时指定的存储引擎；Dingo 提供 LSM、BTree、Txn_LSM、Txn_BTree 四种存储引擎。 默认为：Txn_LSM"
+msgstr ""
+
+#: ../../source/deployment/single-machine/sql_operations.md
+#: a7686527d3ef426786b7f8c0f931fd75
+msgid "Engine = Txn_LSM；"
+msgstr ""
+
+#: ../../source/deployment/single-machine/sql_operations.md
+#: 46eca3b9363440efb66d49276cecc757
+msgid "Index"
+msgstr ""
+
+#: ../../source/deployment/single-machine/sql_operations.md
+#: 7dda3ad859e8415fb5d5f827f9ef9fd3
+msgid "向量索引"
+msgstr ""
+
+#: ../../source/deployment/single-machine/sql_operations.md
+#: 37217ccaf1454e659ae906a24d4a0fd9
+msgid "在向量字段上创建索引，索引类型需指定为 `VECTOR`。"
+msgstr ""
+
+#: ../../source/deployment/single-machine/sql_operations.md
+#: 784192e585704f6c80c28cd7d610e91d
+#, python-brace-format
+msgid "INDEX[index_name ]VECTOR( {index_parameters} )"
+msgstr ""
+
+#: ../../source/deployment/single-machine/sql_operations.md
+#: a668a11dbe674eea876a84b40391e5f8
+msgid "标量索引"
+msgstr ""
+
+#: ../../source/deployment/single-machine/sql_operations.md
+#: 2e2d26c985b540588db7611501742c4d
+msgid "在标量字段上创建的索引，默认索引类型为标量， `Scalar`可写可不写。"
+msgstr ""
+
+#: ../../source/deployment/single-machine/sql_operations.md
+#: 959946457166465795be1aa253f099c2
+#, python-brace-format
+msgid "INDEX[ index_name ] (SCALAR)( {index_parameters} )"
+msgstr ""
+
+#: ../../source/deployment/single-machine/sql_operations.md:19
+#: c4129d0eb33d437cb443d29a508484ed
+msgid "2）SQL示例"
+msgstr ""
+
+#: ../../source/deployment/single-machine/sql_operations.md:21
+#: 9a8f94595fde4f228a02472628462403
+msgid "创建一张带有标量索引的表；"
+msgstr ""
+
+#: ../../source/deployment/single-machine/sql_operations.md:38
+#: d173f836b181417bb528b2c88a995236
+msgid "创建一张带有向量索引的表；"
+msgstr ""
+
+#: ../../source/deployment/single-machine/sql_operations.md:52
+#: 7953fa4f61414b85ae4b117efdcc479c
+msgid "*说明：*"
+msgstr ""
+
+#: ../../source/deployment/single-machine/sql_operations.md:54
+#: c6759dbb84dd4f75871b484c7e5f3b6d
+msgid "创建语句中feature列为向量列，类型为浮点型数组，有向量列之后需要添加向量索引，如果不加向量索引会当做普通的数组类型，向量索引在定义时与标量索引类似，对应定义的方法使用VECTOR，需要的参数有两个一个是向量的id列，目前只支持整型，第二个参数是向量列，目前只有浮点型数组。"
+msgstr ""
+
+#: ../../source/deployment/single-machine/sql_operations.md:56
+#: e106a4c36fd84b8ca1a1ed207f570795
+msgid "2、插入数据"
+msgstr ""
+
+#: ../../source/deployment/single-machine/sql_operations.md:57
+#: 091ee0692f4b44b894258f60c3aab0aa
+msgid "这里以‘vectable’为例，因为向量字段维度指定为8，所以插入时array数组中需要包含8个元素。"
+msgstr ""
+
+#: ../../source/deployment/single-machine/sql_operations.md:66
+#: fc000ddb41a44a1683f2a990015ae0d4
+msgid "3、查询数据"
+msgstr ""
+
+#: ../../source/deployment/single-machine/sql_operations.md:67
+#: aa4931a4971946bdba7faffae6c6e41b
+msgid "全表查询"
+msgstr ""
+
+#: ../../source/deployment/single-machine/sql_operations.md:71
+#: 12961180fdc84b9a9fb4ced224b08ed8
+msgid "条件查询，使用`WHERE`条件语句，对数据进行条件筛选"
+msgstr ""
+
+#: ../../source/deployment/single-machine/sql_operations.md:75
+#: 033725523cb14814bfca585faad9612c
+msgid "4、修改数据"
+msgstr ""
+
+#: ../../source/deployment/single-machine/sql_operations.md:76
+#: cb25ea0e0209468396833582ebeb8431
+msgid "使用`UPDATE TABLE`语句对表中数据进行修改"
+msgstr ""
+
+#: ../../source/deployment/single-machine/sql_operations.md:80
+#: ffa6f674d6f84a0eb5649f5a58326692
+msgid "5、删除表"
+msgstr ""
+
+#: ../../source/deployment/single-machine/sql_operations.md:81
+#: da2effe8a79243b8808baff392fc3ce4
+msgid "使用 `DROP TABLE`语句删除表"
+msgstr ""
+

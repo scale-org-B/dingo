@@ -1,0 +1,522 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2025, DataCanvas
+# This file is distributed under the same license as the DingoDB package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2025.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: DingoDB \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-04-27 18:44+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: zh_CN\n"
+"Language-Team: zh_CN <LL@li.org>\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.17.0\n"
+
+#: ../../source/deployment/single-machine/windows/快速入门.md:1
+#: 50a4cfafac2f4210a037146a077f30cc
+msgid "QuickStart"
+msgstr ""
+
+#: ../../source/deployment/single-machine/windows/快速入门.md:3
+#: d6df4215aeae4f59a9e7e0c7d9567d42
+msgid "1、安装WSL"
+msgstr ""
+
+#: ../../source/deployment/single-machine/windows/快速入门.md:4
+#: ../../source/deployment/single-machine/windows/快速入门.md:65
+#: e5183ea97eff400eb79576f2cf10590d f7330914ddf148b3bdae77fd94003de9
+msgid "1）先决条件"
+msgstr ""
+
+#: ../../source/deployment/single-machine/windows/快速入门.md:5
+#: a04edef61dfd44e0834ab0ee0bee32d4
+msgid "想要成功在Windows 10+ 上运行WSL 2，需要先满足以下硬件条件："
+msgstr ""
+
+#: ../../source/deployment/single-machine/windows/快速入门.md:7
+#: 86a7e0bb217742878df7c14f9b9af632
+msgid "具有二级地址转化（SLAT）的64位处理器；"
+msgstr ""
+
+#: ../../source/deployment/single-machine/windows/快速入门.md:8
+#: d6a1fb9036354d939970299d464d2a55
+msgid "4GB系统RAM；"
+msgstr ""
+
+#: ../../source/deployment/single-machine/windows/快速入门.md:9
+#: b6cccca95b044cc390634ab620ac1c7d
+msgid "在BIOS中启用硬件虚拟化；"
+msgstr ""
+
+#: ../../source/deployment/single-machine/windows/快速入门.md:11
+#: ddfc27f93a6d44f495b2e5e4881eb3cd
+msgid ""
+"*必须运行在 Windows 10 版本 2004 及更高版本（内部版本 19041 及更高版本）或 Windows 11 "
+"才能使用以下命令，否则需要较为复杂的手动安装，这里主要以自动安装为主。*"
+msgstr ""
+
+#: ../../source/deployment/single-machine/windows/快速入门.md:13
+#: 1633d35b425642f6beb897aba07e5390
+msgid "2）下载安装WSL"
+msgstr ""
+
+#: ../../source/deployment/single-machine/windows/快速入门.md:15
+#: b40e45fea95a4e19a0d598d05c06bb65
+msgid ""
+"在管理员模式下打开 PowerShell 或 Windows 命令提示符，方法是右键单击并选择“以管理员身份运行”，输入 'wsl "
+"--install' 命令，**安装完成后重启计算机**。此命令将启用运行 WSL 并安装 Linux 的 Ubuntu 发行版所需的功能。"
+msgstr ""
+
+#: ../../source/deployment/single-machine/windows/快速入门.md:17
+#: 382919d90d0b42dfb5108da911e2846b
+msgid "![Wsl_install](../../images/lite_dingo/wsl_install.png)"
+msgstr ""
+
+#: ../../source/deployment/single-machine/windows/快速入门.md:17
+#: ba873734842f4e21916c202c5d22b4d5
+msgid "Wsl_install"
+msgstr ""
+
+#: ../../source/deployment/single-machine/windows/快速入门.md:19
+#: 27e2eaaa688244eea0dffd77c1c5f948
+msgid "3）重启电脑"
+msgstr ""
+
+#: ../../source/deployment/single-machine/windows/快速入门.md:21
+#: faca9cd13dfd4da6a168dc693057581e
+msgid "重启计算机后会自动安装Linux子系统（默认是Ubuntu）。"
+msgstr ""
+
+#: ../../source/deployment/single-machine/windows/快速入门.md:23
+#: 4f20b1d60d9c48afb081cd901ac2745d
+msgid "![linux_install](../../images/lite_dingo/ubuntu_install.png)"
+msgstr ""
+
+#: ../../source/deployment/single-machine/windows/快速入门.md:23
+#: 92330622660b4c1d9c65b08b06438605
+msgid "linux_install"
+msgstr ""
+
+#: ../../source/deployment/single-machine/windows/快速入门.md:25
+#: 6ae6e92e013f4865ab0f11217525cbff
+msgid "4）检查系统配置"
+msgstr ""
+
+#: ../../source/deployment/single-machine/windows/快速入门.md:27
+#: 73d0a36219734c5ba4f4d9fea8266d51
+msgid "在控制面板->程序→启用或关闭 Windows 功能中检查是否勾选适用于 Linux 的 Windows 子系统和虚拟机平台。"
+msgstr ""
+
+#: ../../source/deployment/single-machine/windows/快速入门.md:29
+#: ac8ad53ecc5a40008c5bb8172fec6513
+msgid "![check_configuration](../../images/lite_dingo/check_Windows_configuration.png)"
+msgstr ""
+
+#: ../../source/deployment/single-machine/windows/快速入门.md:29
+#: 9d26ed81c8cd4d4a8b77d9e9abe94e08
+msgid "check_configuration"
+msgstr ""
+
+#: ../../source/deployment/single-machine/windows/快速入门.md:31
+#: d11a8351541d40bda82a21c81b188d7e
+msgid "5）设置用户名和密码"
+msgstr ""
+
+#: ../../source/deployment/single-machine/windows/快速入门.md:33
+#: 4f5b84505d374ec29924d0c0af1122ae
+msgid ""
+"安装 WSL 后，需要为新安装的 Linux 发行版创建用户帐户和密码。点击 “开始” 菜单打开Linux发行版（默认情况下为 Ubuntu）。 "
+"此时，系统将要求你为 Linux 发行版创建“用户名”和“密码”。 需要注意的是："
+msgstr ""
+
+#: ../../source/deployment/single-machine/windows/快速入门.md:35
+#: 8a5061a9c54e4ab2b664210b1977a9eb
+msgid "此用户名和密码特定于安装的每个单独的 Linux 分发版，与 Windows 用户名无关。"
+msgstr ""
+
+#: ../../source/deployment/single-machine/windows/快速入门.md:36
+#: 228fe56b1ce743d191153b56ee469cf6
+msgid "输入密码时，屏幕上不会显示任何内容。 这称为盲人键入。 你不会看到你正在键入的内容，这是完全正常的。"
+msgstr ""
+
+#: ../../source/deployment/single-machine/windows/快速入门.md:37
+#: bf996922a1944d6f82efb30ff6db22cb
+msgid "创建用户名和密码后，该帐户将是分发版的默认用户，并将在启动时自动登录。"
+msgstr ""
+
+#: ../../source/deployment/single-machine/windows/快速入门.md:38
+#: 762923c343014bd2b0d4f468d5263d07
+msgid "此帐户将被视为 Linux 管理员，能够运行 sudo (Super User Do) 管理命令。"
+msgstr ""
+
+#: ../../source/deployment/single-machine/windows/快速入门.md:39
+#: efd1c5139cf842f4b1e20ee42aca3b6f
+msgid ""
+"在 WSL 上运行的每个 Linux 发行版都有其自己的 Linux 用户帐户和密码。 每当添加分发版、重新安装或重置时，都必须配置一个 "
+"Linux 用户帐户。"
+msgstr ""
+
+#: ../../source/deployment/single-machine/windows/快速入门.md:41
+#: 44b0e59517ce49f7a9a2bb3963adb5cc
+msgid "若要更改或重置密码，请打开 Linux 发行版并输入命令：passwd。 系统会要求你输入当前密码，然后要求输入新密码，之后再确认新密码。"
+msgstr ""
+
+#: ../../source/deployment/single-machine/windows/快速入门.md:43
+#: 0debc37f92ad43519260ce8803c21562
+msgid "_**忘记密码**_"
+msgstr ""
+
+#: ../../source/deployment/single-machine/windows/快速入门.md:45
+#: 0898728a86524aeeafa3a7be49d65e7c
+msgid "a. 请打开 PowerShell，并使用以下命令进入默认 WSL 分发版的根目录：wsl -u root"
+msgstr ""
+
+#: ../../source/deployment/single-machine/windows/快速入门.md:47
+#: 4ffce63853594fa78fc719dce5254180
+msgid "如果需要在非默认分发版中更新忘记的密码，请使用命令：wsl -d Debian -u root，并将 Debian 替换为目标分发版的名称。"
+msgstr ""
+
+#: ../../source/deployment/single-machine/windows/快速入门.md:49
+#: 89ba21b31d084b98baa393f5bcf63c0a
+msgid ""
+"b. 在 PowerShell 内的根级别打开 WSL 发行版后，可使用此命令更新密码：passwd <username>，其中 "
+"<username> 是发行版中帐户的用户名，而你忘记了它的密码。"
+msgstr ""
+
+#: ../../source/deployment/single-machine/windows/快速入门.md:51
+#: 7b28fd4b71fd45de89f55a0e3d7a575a
+msgid ""
+"c. 系统将提示你输入新的 UNIX 密码，然后确认该密码。 在被告知密码已成功更新后，请使用以下命令在 PowerShell 内关闭 "
+"WSL：exit。"
+msgstr ""
+
+#: ../../source/deployment/single-machine/windows/快速入门.md:53
+#: bbc81b2cd2574f8480db2e5e45c329cb
+msgid "![reset_password](../../images/lite_dingo/reset_unix_passsword.png)"
+msgstr ""
+
+#: ../../source/deployment/single-machine/windows/快速入门.md:53
+#: 089a54dfde774a15809178841df41657
+msgid "reset_password"
+msgstr ""
+
+#: ../../source/deployment/single-machine/windows/快速入门.md:55
+#: 00c6dfbf0cb74c16bfcb29483a3bd66b
+msgid "6）检查WSL版本"
+msgstr ""
+
+#: ../../source/deployment/single-machine/windows/快速入门.md:57
+#: 05065c4e61294938967f2f78c8e6f8ad
+msgid ""
+"可列出已安装的 Linux 发行版，并通过在 PowerShell 或 Windows 命令提示符中输入以下命令来检查每个发行版的 WSL "
+"版本：wsl -l -v，默认是 WSL 2。"
+msgstr ""
+
+#: ../../source/deployment/single-machine/windows/快速入门.md:59
+#: 29c54c3478184f438d21b83a1acfae83
+msgid "`wsl -l -v`"
+msgstr ""
+
+#: ../../source/deployment/single-machine/windows/快速入门.md:61
+#: 4a4059c3b102441eb283ba96ebe96f02
+msgid "![wsl_version](../../images/lite_dingo/wsl_version.png)"
+msgstr ""
+
+#: ../../source/deployment/single-machine/windows/快速入门.md:61
+#: 23808900cce64fd09c831b611e00fabb
+msgid "wsl_version"
+msgstr ""
+
+#: ../../source/deployment/single-machine/windows/快速入门.md:63
+#: 821df675078d49a2af8b319d8ef4aed3
+msgid "2、安装Docker DeskTop"
+msgstr ""
+
+#: ../../source/deployment/single-machine/windows/快速入门.md:66
+#: d5998804ec97493181cbd5dbdb6aaa7f
+msgid "WSL version 1.1.3.0 或者更高版本。"
+msgstr ""
+
+#: ../../source/deployment/single-machine/windows/快速入门.md:67
+#: 359cead9da6c4917a4b0fcd681362775
+msgid "Windows 11 64位：家庭版、专业版、企业版、教育版需要21H2或更高版本。"
+msgstr ""
+
+#: ../../source/deployment/single-machine/windows/快速入门.md:68
+#: 2872a3f6834e4b7ebb4704c07fc1607f
+msgid "Windows 10 64bit:"
+msgstr ""
+
+#: ../../source/deployment/single-machine/windows/快速入门.md:69
+#: 4553a5de8f2241a780c39b2852a25249
+msgid "推家使用家庭版、专业版、企业版、教育版需要22H2（版本 19045）或更高版本。"
+msgstr ""
+
+#: ../../source/deployment/single-machine/windows/快速入门.md:70
+#: e710df4ebd064d79a52ef69e34294eb4
+msgid "最低要求为家庭版、专业版、企业版、教育版需要21H2（版本 19044）或更高版本。"
+msgstr ""
+
+#: ../../source/deployment/single-machine/windows/快速入门.md:71
+#: 63a36a6c0da84c3086b6d1f6842adadc
+msgid "在 Windows 上启用 WSL 2 功能"
+msgstr ""
+
+#: ../../source/deployment/single-machine/windows/快速入门.md:73
+#: e2b456f096d047b5b3bd212e69587536
+msgid "2）下载安装Docker DeskTop"
+msgstr ""
+
+#: ../../source/deployment/single-machine/windows/快速入门.md:75
+#: ec5746214ead428fa163578112296d80
+msgid ""
+"[Docker "
+"DeskTop下载](https://desktop.docker.com/win/main/amd64/Docker%20Desktop%20Installer.exe?_gl=1*154qt9t*_ga*MTAyNTc0ODM4My4xNzE1MTUxNTE4*_ga_XJWPQMJYHQ*MTcxNTIzNDg5NC4zLjAuMTcxNTIzNDg5NC42MC4wLjA)"
+msgstr ""
+
+#: ../../source/deployment/single-machine/windows/快速入门.md:77
+#: e23095f749be4d3fb891b9ba070a02e0
+msgid "![docker_download](../../images/lite_dingo/dockerDesk_download.png)"
+msgstr ""
+
+#: ../../source/deployment/single-machine/windows/快速入门.md:77
+#: 46e2580893104c068f9207b0804d6e02
+msgid "docker_download"
+msgstr ""
+
+#: ../../source/deployment/single-machine/windows/快速入门.md:79
+#: 5bea668fde144864a7938346ab69a852
+msgid "![docker_install](../../images/lite_dingo/dockerDesk_install.png)"
+msgstr ""
+
+#: ../../source/deployment/single-machine/windows/快速入门.md:79
+#: bf921ccaf5514ce9b657fb32b76616fc
+msgid "docker_install"
+msgstr ""
+
+#: ../../source/deployment/single-machine/windows/快速入门.md:81
+#: e227df1c374d44558bb65ba1cb52005a
+msgid "![dockerDeskTop](../../images/lite_dingo/dockerDesktop.png)"
+msgstr ""
+
+#: ../../source/deployment/single-machine/windows/快速入门.md:81
+#: dfefa30a6b344ff0950f7443851be297
+msgid "dockerDeskTop"
+msgstr ""
+
+#: ../../source/deployment/single-machine/windows/快速入门.md:83
+#: d9a8cd7c680c4eac8390412fb18be016
+msgid "3）启动Docker DeskTop"
+msgstr ""
+
+#: ../../source/deployment/single-machine/windows/快速入门.md:85
+#: 6f6854ebc1634d6f9a0da8124d9325f8
+msgid "安装完成。在启动Docker Desktop过程中，如果出现下述报错，可以在 Windows 设置中点击更新 Windows，更新后重启电脑可解决。"
+msgstr ""
+
+#: ../../source/deployment/single-machine/windows/快速入门.md:87
+#: 20441d72974d42a68c5548e8a922275b
+msgid "![dockerDesk_error](../../images/lite_dingo/dockerdesk_error.png)"
+msgstr ""
+
+#: ../../source/deployment/single-machine/windows/快速入门.md:87
+#: 8400190b692f405ebf33dfe4bfb29459
+msgid "dockerDesk_error"
+msgstr ""
+
+#: ../../source/deployment/single-machine/windows/快速入门.md:89
+#: 1ae3462e899044c692a0ebf4cd144663
+msgid "![windows_update](../../images/lite_dingo/windows_update.png)"
+msgstr ""
+
+#: ../../source/deployment/single-machine/windows/快速入门.md:89
+#: 64bcb70ceb974c54abb5a874a393fe5b
+msgid "windows_update"
+msgstr ""
+
+#: ../../source/deployment/single-machine/windows/快速入门.md:91
+#: 6247cceefd664099aa8f2b4539b5edf2
+msgid "_**特别注意**_"
+msgstr ""
+
+#: ../../source/deployment/single-machine/windows/快速入门.md:93
+#: 912629f515ce4c2684d9ba188a74cfd1
+msgid ""
+"Docker desktop 和Ubuntu里的 docker不同不同，他有一套特殊的工作机制：它会在 wsl2 "
+"里面加载一个块设备，然后直接用这个块设备里面的全套 docker 环境，包括 docker 命令、docker proxy、docker "
+"image 目录。ubuntu 里面不要安装 docker，完全使用 docker desktop。"
+msgstr ""
+
+#: ../../source/deployment/single-machine/windows/快速入门.md:95
+#: 9ecbca2c0f4f4c2f92b7b4937d85a8ff
+msgid "3、Docker部署单机版DingoDB"
+msgstr ""
+
+#: ../../source/deployment/single-machine/windows/快速入门.md:97
+#: 19d81840e221417b91ed381e85fe1695
+msgid "1）创建配置文件docker-compose.lite.yml"
+msgstr ""
+
+#: ../../source/deployment/single-machine/windows/快速入门.md:99
+#: daa37efa26d644feb3500dd38d5279ed
+msgid "在 Windows 目录下新建文件 docker-compose.lite.yml"
+msgstr ""
+
+#: ../../source/deployment/single-machine/windows/快速入门.md:217
+#: 2e686fcd942b4943a2bb6c2edb0e34bc
+msgid "docker-compose.lite.yml 重要参数说明"
+msgstr ""
+
+#: ../../source/deployment/single-machine/windows/快速入门.md:231
+#: 775473493c5844fd831b346678e4458e
+msgid "2）数据持久化"
+msgstr ""
+
+#: ../../source/deployment/single-machine/windows/快速入门.md:232
+#: d917f88eb5774552858977c1cdc5bef2
+msgid ""
+"在 docker-compose.lite.yml 中配置 volume 挂载。参数含义为 "
+"宿主机路径：容器内路径。*容器内路径不要修改，宿主机路径使用绝对路径，保证盘符存在，目录不存在会自动创建目录。*"
+msgstr ""
+
+#: ../../source/deployment/single-machine/windows/快速入门.md:252
+#: 1ef933e041be44348c585bae795513f9
+msgid "*启动 Docker Desktop 后,* 在yaml所在目录下打开 Powershell ，输入命令,拉取 dingodb 镜像并启动容器："
+msgstr ""
+
+#: ../../source/deployment/single-machine/windows/快速入门.md:259
+#: c0e980b9f18a4839b19e0e72472f155c
+msgid "3）查看进程"
+msgstr ""
+
+#: ../../source/deployment/single-machine/windows/快速入门.md:260
+#: 398cab4863e04b639b854ae21d5d26dc
+msgid ""
+"通过Docker Tesktop 查看容器状态和资源使用情况。 "
+"![docker](../../images/lite_dingo/dockerDesktop.png)"
+msgstr ""
+
+#: ../../source/deployment/single-machine/windows/快速入门.md:260
+#: fb6b7a27fa384dd0a54c2087e7f14617
+msgid "docker"
+msgstr ""
+
+#: ../../source/deployment/single-machine/windows/快速入门.md:263
+#: a4f683ffc3d7460eacb2b66bed70effd
+msgid ""
+"通过 localhost：22001或者127.0.0.1：22001 查看 Dingo-store 服务信息。 "
+"![dingo_monitor](../../images/lite_dingo/dingo_monitor.png)"
+msgstr ""
+
+#: ../../source/deployment/single-machine/windows/快速入门.md:263
+#: 969a0d891bea4d98a72fe40e25940485
+msgid "dingo_monitor"
+msgstr ""
+
+#: ../../source/deployment/single-machine/windows/快速入门.md:266
+#: 42f00064df11433fa072043be5532871
+msgid "4、开启DingoDB之旅"
+msgstr ""
+
+#: ../../source/deployment/single-machine/windows/快速入门.md:268
+#: f5b73f558fef47c09932982832f47559
+msgid "以下提供两种使用方式。"
+msgstr ""
+
+#: ../../source/deployment/single-machine/windows/快速入门.md:270
+#: 81585f8abdb548fdb7d2764b6e585505
+msgid "_DBeaver_"
+msgstr ""
+
+#: ../../source/deployment/single-machine/windows/快速入门.md:272
+#: 94e66af404134ab786fc088ec046e8b1
+msgid "1）创建一个连接"
+msgstr ""
+
+#: ../../source/deployment/single-machine/windows/快速入门.md:273
+#: 168d6e02a52a4dc783adb9cb202fc2aa
+msgid "![dbeaver_connect](../../images/lite_dingo/dbeaver_create_new_connection.png)"
+msgstr ""
+
+#: ../../source/deployment/single-machine/windows/快速入门.md:273
+#: 47505c771f604beabb0a9f35aa3ef4e1
+msgid "dbeaver_connect"
+msgstr ""
+
+#: ../../source/deployment/single-machine/windows/快速入门.md:275
+#: 6b18382f4bb540b8814e47366a78c614
+msgid "2）选择Mysql驱动"
+msgstr ""
+
+#: ../../source/deployment/single-machine/windows/快速入门.md:276
+#: d993c8ef00044c71aa6095c6e6bb52a8
+msgid "![dingo_mysql](../../images/lite_dingo/dbeaver_connect_dingodb.png)"
+msgstr ""
+
+#: ../../source/deployment/single-machine/windows/快速入门.md:276
+#: 9486bce54b744362891427ac4d10504d
+msgid "dingo_mysql"
+msgstr ""
+
+#: ../../source/deployment/single-machine/windows/快速入门.md:278
+#: 1b9e2cd94e0740229ba73daa1d130b32
+msgid "3）配置连接参数"
+msgstr ""
+
+#: ../../source/deployment/single-machine/windows/快速入门.md:279
+#: 20671a1337db43d4a76a6dacfdf3907b
+msgid "![dingo_parameter](../../images/lite_dingo/dbeaver_connect_dingodb_parameter.png)"
+msgstr ""
+
+#: ../../source/deployment/single-machine/windows/快速入门.md:279
+#: 13d52f6ee886405297234cfd8482872e
+msgid "dingo_parameter"
+msgstr ""
+
+#: ../../source/deployment/single-machine/windows/快速入门.md:281
+#: 814cbfb16bc14cd69be967139a219e87
+msgid "4）测试链接"
+msgstr ""
+
+#: ../../source/deployment/single-machine/windows/快速入门.md:282
+#: 2b70faadc66c4c0fb14cbeb74f72ef5f
+msgid "![test_connection](../../images/lite_dingo/dbeaver_testConnetion.png)"
+msgstr ""
+
+#: ../../source/deployment/single-machine/windows/快速入门.md:282
+#: 18f8783cfd2e40a88b83add076a091a9
+msgid "test_connection"
+msgstr ""
+
+#: ../../source/deployment/single-machine/windows/快速入门.md:284
+#: 19e5be009eb7444bbca22ee8dfeea578
+msgid "_Mysql客户端_"
+msgstr ""
+
+#: ../../source/deployment/single-machine/windows/快速入门.md:286
+#: 9c058f3eafee4e77af67c6e0f5a0bc94
+msgid "1）安装Mysql客户端"
+msgstr ""
+
+#: ../../source/deployment/single-machine/windows/快速入门.md:291
+#: f67ab72eaab74165976941719d0a5c6c
+msgid "2）查看Mysql版本，建议使用v8.0.36及以上的版本"
+msgstr ""
+
+#: ../../source/deployment/single-machine/windows/快速入门.md:296
+#: e70ec1d0fcfa4742ae8dbfb034b0c30b
+msgid "3）连接DingoDB"
+msgstr ""
+
+#: ../../source/deployment/single-machine/windows/快速入门.md:297
+#: 35c13892c81347f5b793ae95bb24ec4f
+msgid "密码默认为：*123123*"
+msgstr ""
+
